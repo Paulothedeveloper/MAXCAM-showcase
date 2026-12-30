@@ -94,14 +94,15 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  .hero .wrap,.cols,.plans{grid-template-columns:1fr}
  .grid{grid-template-columns:repeat(2,1fr)}
  .hero-phone{width:min(100%,260px)}
- .mancha{opacity:1;right:-120px}
+ .mancha{height:30%;top:auto;bottom:0;right:-30px}
+ nav{display:none}
+ header .wrap{justify-content:space-between}
 }
 @media (max-width:560px){
  body{font-size:17px}
  .grid{grid-template-columns:1fr}
- nav{display:none}
- header .wrap{justify-content:space-between}
  .brand img{width:130px}
+ .mancha{height:22%;right:-40px}
  .btn{width:100%;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
