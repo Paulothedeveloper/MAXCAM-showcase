@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="MAXCAM: câmera pro na mão. Câmera manual profissional para Android." width="100%"></p>
 
+<p align="center"><img src="assets/banner-motion.gif" alt="Animação: uma caixa de seleção desenha as alças em volta de MÃO e um cursor azul aponta para ela." width="100%"></p>
+
 # MAXCAM
 
 **Câmera manual profissional para Android.** Ajuste ISO, obturador, foco e balanço de branco à mão, escolha a lente física e grave em RAW, 4K e formatos de cinema. Sem conta, sem anúncios e sem rastreamento.

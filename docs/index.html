@@ -10,6 +10,7 @@
 <meta property="og:image" content="img/social-preview.png">
 <meta name="theme-color" content="#E4FF30">
 <link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="motion.css">
 <style>
 @font-face{font-family:"Alca";src:url("fonts/Alca-variavel.ttf") format("truetype");font-weight:400;font-stretch:50% 200%;font-display:swap}
 @font-face{font-family:"Onest";src:url("fonts/Onest.ttf") format("truetype");font-weight:100 900;font-display:swap}
@@ -23,11 +24,7 @@ a{color:inherit}
 h1.alca{font-size:clamp(32px,6.2vw,84px)}
 h2.alca{font-size:clamp(26px,4.4vw,56px);margin-bottom:.5em}
 h3{font-weight:800;font-size:1.15rem;margin-bottom:.3em}
-.sel{position:relative;display:inline-block;padding:.04em .2em;margin:0 .1em;border:4px solid var(--escuro)}
-.sel i{position:absolute;width:14px;height:14px;background:var(--escuro)}
-.sel i:nth-child(1){left:-9px;top:-9px}.sel i:nth-child(2){right:-9px;top:-9px}
-.sel i:nth-child(3){left:-9px;bottom:-9px}.sel i:nth-child(4){right:-9px;bottom:-9px}
-.on-dark .sel{border-color:var(--amarelo)}.on-dark .sel i{background:var(--amarelo)}
+.on-dark [data-selecao]{--c:var(--amarelo)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
 section{padding:clamp(48px,8vw,104px) 0;position:relative;overflow:hidden}
 .bg-amarelo{background:var(--amarelo)}.bg-branco{background:var(--branco)}.bg-escuro{background:var(--escuro);color:var(--branco)}
@@ -81,6 +78,7 @@ nav a:hover,nav a:focus-visible{border-bottom-color:var(--azul)}
 .priv ul{list-style:none;padding:0}
 .priv li::before{content:"";display:inline-block;width:12px;height:12px;background:var(--amarelo);margin-right:12px}
 .final{text-align:left}
+.letreiro{font-size:clamp(28px,6vw,64px);margin-top:36px}
 .links{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-weight:700}
 footer{background:var(--escuro);color:var(--branco);padding:36px 0 44px;font-size:.92rem}
 footer .wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
@@ -105,6 +103,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  .mancha{height:22%;right:-40px}
  .btn{width:100%;text-align:center}
 }
+@media(hover:hover) and (pointer:fine){.mo .hero-phone .cursor{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
@@ -124,7 +123,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  <img class="mancha" src="img/mancha.svg" alt="">
  <div class="wrap">
   <div>
-   <h1 class="alca">Câmera pro<br>na <span class="sel">mão<i></i><i></i><i></i><i></i></span></h1>
+   <h1 class="alca">Câmera pro<br>na <span data-selecao>mão</span></h1>
    <p class="lead">MAXCAM é uma câmera manual profissional para Android: você controla ISO, obturador, foco e balanço de branco, e grava em RAW, 4K e formatos de cinema. Sem conta, sem anúncios, sem rastreamento.</p>
    <div class="cta-row">
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.paulocodex.maxcam">Baixar na Google Play</a>
@@ -133,7 +132,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
    <p class="cta-note">Grátis para baixar. O MAXCAM PRO é uma compra única e opcional, sem assinatura.</p>
   </div>
   <div class="hero-phone">
-   <div class="phone"><img src="img/capturas/01-camera-video.jpg" alt="Tela da câmera de vídeo do MAXCAM com controles de lente, quadro, obturador, foco, ISO e balanço de branco" width="640" height="1351"></div>
+   <div class="phone" data-cursor="você"><img src="img/capturas/01-camera-video.jpg" alt="Tela da câmera de vídeo do MAXCAM com controles de lente, quadro, obturador, foco, ISO e balanço de branco" width="640" height="1351"></div>
    <img class="cursor" src="img/cursor-azul.svg" alt="" width="64" height="64">
   </div>
  </div>
@@ -141,13 +140,13 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 
 <section class="bg-branco" id="o-que-e">
  <div class="wrap">
-  <h2 class="alca">O que é o <span class="sel">MAXCAM<i></i><i></i><i></i><i></i></span></h2>
+  <h2 class="alca">O que é o <span data-selecao>MAXCAM</span></h2>
   <div class="cols">
    <div>
     <p>O MAXCAM é uma câmera manual para foto e vídeo. Ajuste ISO, velocidade do obturador, foco e balanço de branco à mão, escolha a lente física que quer usar e grave com as ferramentas de um set.</p>
     <p>Tudo roda no seu celular. Fotos, vídeos e áudios ficam no aparelho.</p>
    </div>
-   <div class="fact">
+   <div class="fact" data-reveal>
     <h3>Em uma linha</h3>
     <ul>
      <li>Android, interface em português, inglês, espanhol e francês</li>
@@ -162,18 +161,18 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 
 <section class="bg-amarelo" id="galeria">
  <div class="wrap">
-  <h2 class="alca">A interface <span class="sel">real<i></i><i></i><i></i><i></i></span></h2>
+  <h2 class="alca">A interface <span data-selecao>real</span></h2>
   <p>Capturas do app rodando em um emulador Android. Toque numa tela para ampliar.</p>
   <div class="gallery" role="list">
-   <figure role="listitem"><button type="button" data-src="img/capturas/01-camera-video.jpg" data-alt="Câmera de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/01-camera-video.jpg" alt="Câmera de vídeo" width="640" height="1351"></div></button><figcaption>Câmera de vídeo</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/02-camera-foto.jpg" data-alt="Câmera de foto"><div class="phone"><img loading="lazy" src="img/capturas/02-camera-foto.jpg" alt="Câmera de foto" width="640" height="1351"></div></button><figcaption>Câmera de foto</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/03-escopes-zebra.jpg" data-alt="Escopes: zebra, peaking e false color"><div class="phone"><img loading="lazy" src="img/capturas/03-escopes-zebra.jpg" alt="Painel de escopos com zebra, peaking e false IRE" width="640" height="1351"></div></button><figcaption>Zebra, peaking e false IRE</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/04-lut.jpg" data-alt="Painel de LUT"><div class="phone"><img loading="lazy" src="img/capturas/04-lut.jpg" alt="Painel de LUT com looks e opção de gravar no vídeo" width="640" height="1351"></div></button><figcaption>LUTs no visor ou no vídeo</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/05-ajustes-video.jpg" data-alt="Ajustes de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/05-ajustes-video.jpg" alt="Ajustes de vídeo, cor, escopos e grades" width="640" height="1334"></div></button><figcaption>Ajustes de vídeo, cor e grades</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/06-estudio-audio.jpg" data-alt="Estúdio de Áudio"><div class="phone"><img loading="lazy" src="img/capturas/06-estudio-audio.jpg" alt="Estúdio de Áudio com medidor, ganho, entrada e efeitos" width="640" height="1351"></div></button><figcaption>Estúdio de Áudio</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/07-album.jpg" data-alt="Álbum"><div class="phone"><img loading="lazy" src="img/capturas/07-album.jpg" alt="Álbum com as fotos feitas no app" width="640" height="1351"></div></button><figcaption>Álbum</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/08-camera-pt-br.jpg" data-alt="Câmera em português"><div class="phone"><img loading="lazy" src="img/capturas/08-camera-pt-br.jpg" alt="Câmera com a interface em português" width="640" height="1351"></div></button><figcaption>Interface em português</figcaption></figure>
-   <figure role="listitem"><button type="button" data-src="img/capturas/09-ajustes-pt-br.jpg" data-alt="Ajustes em português"><div class="phone"><img loading="lazy" src="img/capturas/09-ajustes-pt-br.jpg" alt="Ajustes em português" width="640" height="1334"></div></button><figcaption>Ajustes em português</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/01-camera-video.jpg" data-alt="Câmera de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/01-camera-video.jpg" alt="Câmera de vídeo" width="640" height="1351"></div></button><figcaption>Câmera de vídeo</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/02-camera-foto.jpg" data-alt="Câmera de foto"><div class="phone"><img loading="lazy" src="img/capturas/02-camera-foto.jpg" alt="Câmera de foto" width="640" height="1351"></div></button><figcaption>Câmera de foto</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/03-escopes-zebra.jpg" data-alt="Escopes: zebra, peaking e false color"><div class="phone"><img loading="lazy" src="img/capturas/03-escopes-zebra.jpg" alt="Painel de escopos com zebra, peaking e false IRE" width="640" height="1351"></div></button><figcaption>Zebra, peaking e false IRE</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/04-lut.jpg" data-alt="Painel de LUT"><div class="phone"><img loading="lazy" src="img/capturas/04-lut.jpg" alt="Painel de LUT com looks e opção de gravar no vídeo" width="640" height="1351"></div></button><figcaption>LUTs no visor ou no vídeo</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/05-ajustes-video.jpg" data-alt="Ajustes de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/05-ajustes-video.jpg" alt="Ajustes de vídeo, cor, escopos e grades" width="640" height="1334"></div></button><figcaption>Ajustes de vídeo, cor e grades</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/06-estudio-audio.jpg" data-alt="Estúdio de Áudio"><div class="phone"><img loading="lazy" src="img/capturas/06-estudio-audio.jpg" alt="Estúdio de Áudio com medidor, ganho, entrada e efeitos" width="640" height="1351"></div></button><figcaption>Estúdio de Áudio</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/07-album.jpg" data-alt="Álbum"><div class="phone"><img loading="lazy" src="img/capturas/07-album.jpg" alt="Álbum com as fotos feitas no app" width="640" height="1351"></div></button><figcaption>Álbum</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/08-camera-pt-br.jpg" data-alt="Câmera em português"><div class="phone"><img loading="lazy" src="img/capturas/08-camera-pt-br.jpg" alt="Câmera com a interface em português" width="640" height="1351"></div></button><figcaption>Interface em português</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/09-ajustes-pt-br.jpg" data-alt="Ajustes em português"><div class="phone"><img loading="lazy" src="img/capturas/09-ajustes-pt-br.jpg" alt="Ajustes em português" width="640" height="1334"></div></button><figcaption>Ajustes em português</figcaption></figure>
   </div>
   <p class="note">Cena do visor: exemplo (a cena virtual do emulador, não uma foto real); interface real. Algumas telas vêm de uma versão de teste com o PRO liberado para mostrar os recursos. Capturas feitas em emulador, não em aparelho físico.</p>
  </div>
@@ -181,10 +180,10 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 
 <section class="bg-branco" id="planos">
  <div class="wrap">
-  <h2 class="alca">Grátis x <span class="sel">PRO<i></i><i></i><i></i><i></i></span></h2>
+  <h2 class="alca">Grátis x <span data-selecao>PRO</span></h2>
   <p>Baixe grátis e teste. O PRO é uma compra única e opcional, sem assinatura. O preço é o que a Google Play mostra no seu país.</p>
   <div class="plans">
-   <div class="plan free">
+   <div class="plan free" data-reveal data-cursor="grátis">
     <h3>Grátis</h3>
     <ul>
      <li>Foto e vídeo até 1080p a 30 fps, clipes de até 60 s</li>
@@ -195,14 +194,14 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
      <li>LUTs 3D integradas, claquete digital</li>
     </ul>
    </div>
-   <div class="plan pro">
+   <div class="plan pro" data-reveal="2" data-cursor="PRO">
     <h3>PRO</h3>
     <span class="tag">Compra única</span>
     <ul>
      <li>4K, 60 fps, Open Gate, HLG 10-bit, câmera lenta e timelapse</li>
      <li>RAW DNG, ISO, obturador, EV, balanço de branco e foco manuais</li>
      <li>Gaveta de lentes, escopos, zebra, false color e peaking</li>
-     <li>17 grades, LUT .cube própria e LUT gravada no vídeo</li>
+     <li><b data-contador="17">17</b> grades, LUT .cube própria e LUT gravada no vídeo</li>
      <li>Áudio WAV 48 kHz, EQ, compressor, gate, reverb e corte de graves</li>
      <li>Marca d'água e GPS na foto</li>
     </ul>
@@ -213,24 +212,24 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 
 <section class="bg-amarelo" id="recursos">
  <div class="wrap">
-  <h2 class="alca">Recursos para <span class="sel">filmar<i></i><i></i><i></i><i></i></span></h2>
+  <h2 class="alca">Recursos para <span data-selecao>filmar</span></h2>
   <div class="grid">
-   <div class="card"><h3>Câmera manual <span class="badge">PRO</span></h3><p>ISO, velocidade ou ângulo do obturador, EV e balanço de branco em Kelvin. Foco manual com lupa de 2x e 4x. Todo ajuste tem modo automático (A).</p></div>
-   <div class="card"><h3>Lentes <span class="badge">PRO</span></h3><p>Escolha a lente física: ultra-angular, principal e teleobjetivas, nos aparelhos que têm. O app mostra qual lente real está em uso.</p></div>
-   <div class="card"><h3>RAW, 4K, HLG, câmera lenta <span class="badge">PRO</span></h3><p>RAW DNG de 16 bits, até 4K a 60 fps, Open Gate 4:3, HDR HLG 10-bit e 120 e 240 fps, quando o hardware do celular permite.</p></div>
-   <div class="card alt"><h3>Escopos <span class="badge" style="background:var(--amarelo);color:var(--escuro)">PRO</span></h3><p>Histograma de luma e RGB, waveform, parade e vetorscópio, mais zebra, false color e peaking. Servem para monitorar e nunca entram na gravação.</p></div>
-   <div class="card alt"><h3>LUTs</h3><p>LUTs 3D integradas, no visor ou gravadas no vídeo. No PRO, importe a sua LUT .cube.</p></div>
-   <div class="card alt"><h3>Estúdio de Áudio</h3><p>Gravador nativo com medidor, ganho e entrada por USB-C ou Bluetooth. No PRO: WAV 48 kHz, EQ de 7 bandas, compressor, gate e reverb.</p></div>
-   <div class="card"><h3>Álbum</h3><p>As fotos, os vídeos e os áudios gravados ficam no app, com busca, filtro e seleção.</p></div>
-   <div class="card"><h3>Enquadramento</h3><p>Proporções 3:4, 9:16, 1:1, 16:9, 2,39:1 e Full, com prévia igual ao arquivo, e nível com giroscópio.</p></div>
-   <div class="card"><h3>Para o set</h3><p>Claquete digital, saída HDMI limpa pelo USB-C e guia do sol com os horários da golden hour.</p></div>
+   <div class="card" data-reveal><h3>Câmera manual <span class="badge">PRO</span></h3><p>ISO, velocidade ou ângulo do obturador, EV e balanço de branco em Kelvin. Foco manual com lupa de 2x e 4x. Todo ajuste tem modo automático (A).</p></div>
+   <div class="card" data-reveal><h3>Lentes <span class="badge">PRO</span></h3><p>Escolha a lente física: ultra-angular, principal e teleobjetivas, nos aparelhos que têm. O app mostra qual lente real está em uso.</p></div>
+   <div class="card" data-reveal><h3>RAW, 4K, HLG, câmera lenta <span class="badge">PRO</span></h3><p>RAW DNG de 16 bits, até 4K a 60 fps, Open Gate 4:3, HDR HLG 10-bit e 120 e 240 fps, quando o hardware do celular permite.</p></div>
+   <div class="card alt" data-reveal><h3>Escopos <span class="badge" style="background:var(--amarelo);color:var(--escuro)">PRO</span></h3><p>Histograma de luma e RGB, waveform, parade e vetorscópio, mais zebra, false color e peaking. Servem para monitorar e nunca entram na gravação.</p></div>
+   <div class="card alt" data-reveal><h3>LUTs</h3><p>LUTs 3D integradas, no visor ou gravadas no vídeo. No PRO, importe a sua LUT .cube.</p></div>
+   <div class="card alt" data-reveal><h3>Estúdio de Áudio</h3><p>Gravador nativo com medidor, ganho e entrada por USB-C ou Bluetooth. No PRO: WAV 48 kHz, EQ de 7 bandas, compressor, gate e reverb.</p></div>
+   <div class="card" data-reveal><h3>Álbum</h3><p>As fotos, os vídeos e os áudios gravados ficam no app, com busca, filtro e seleção.</p></div>
+   <div class="card" data-reveal><h3>Enquadramento</h3><p>Proporções 3:4, 9:16, 1:1, 16:9, 2,39:1 e Full, com prévia igual ao arquivo, e nível com giroscópio.</p></div>
+   <div class="card" data-reveal><h3>Para o set</h3><p>Claquete digital, saída HDMI limpa pelo USB-C e guia do sol com os horários da golden hour.</p></div>
   </div>
  </div>
 </section>
 
 <section class="bg-escuro on-dark priv" id="privacidade">
  <div class="wrap">
-  <h2 class="alca">O app é <span class="sel">seu<i></i><i></i><i></i><i></i></span></h2>
+  <h2 class="alca">O app é <span data-selecao>seu</span></h2>
   <div class="cols">
    <ul>
     <li>Sem conta e sem nuvem</li>
@@ -249,8 +248,9 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 <section class="bg-amarelo final">
  <img class="mancha" src="img/mancha.svg" alt="" style="opacity:1">
  <div class="wrap" style="position:relative;z-index:1">
-  <h2 class="alca">Leve a câmera na <span class="sel">mão<i></i><i></i><i></i><i></i></span></h2>
+  <h2 class="alca">Leve a câmera na <span data-selecao>mão</span></h2>
   <div class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.paulocodex.maxcam">Baixar na Google Play</a></div>
+  <div class="alca letreiro" data-letreiro aria-label="Foto, vídeo, RAW DNG, 4K, LUT, zebra, peaking"><span>FOTO · VÍDEO · RAW DNG · 4K · LUT · ZEBRA · PEAKING · </span><span aria-hidden="true">FOTO · VÍDEO · RAW DNG · 4K · LUT · ZEBRA · PEAKING · </span></div>
   <div class="links">
    <a href="https://legal.paulocodex.com/maxcam/privacidade.html">Política de privacidade</a>
    <a href="https://legal.paulocodex.com/maxcam/suporte.html">Suporte</a>
@@ -268,6 +268,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 </footer>
 
 <dialog id="zoom" aria-label="Tela ampliada"><button type="button" id="fechar">Fechar</button><img alt="" id="zoomimg"></dialog>
+<script src="motion.js" defer></script>
 <script>
 (function(){
  var d=document.getElementById('zoom'),i=document.getElementById('zoomimg');
