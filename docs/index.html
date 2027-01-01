@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAXCAM: câmera profissional manual para Android</title>
-<meta name="description" content="MAXCAM é uma câmera manual profissional para Android: ISO, obturador, foco, RAW, 4K, LUTs, escopos e estúdio de áudio. Sem conta, sem anúncios e sem rastreamento. Compra única opcional.">
-<meta property="og:title" content="MAXCAM: câmera profissional manual para Android">
+<title>MAXCAM: câmera profissional manual para Android e iPhone</title>
+<meta name="description" content="MAXCAM é uma câmera manual profissional para Android e iPhone: ISO, obturador, foco, RAW, 4K, LUTs, escopos e estúdio de áudio. Sem conta, sem anúncios e sem rastreamento. Compra única opcional.">
+<meta property="og:title" content="MAXCAM: câmera profissional manual para Android e iPhone">
 <meta property="og:description" content="Controles manuais, RAW, 4K, LUTs, escopos e estúdio de áudio. Sem conta, sem anúncios, sem rastreamento.">
 <meta property="og:image" content="img/social-preview.png">
 <meta name="theme-color" content="#E4FF30">
@@ -105,6 +105,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 }
 @media(hover:hover) and (pointer:fine){.mo .hero-phone .cursor{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.filme{align-items:center}.filme p+p{margin-top:1em}.filme video{display:block;width:min(100%,380px);height:auto;margin:0 auto;border-radius:30px;border:4px solid var(--amarelo);background:#15130a}
 </style>
 </head>
 <body>
@@ -112,7 +113,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  <div class="wrap">
   <a class="brand" href="#topo" aria-label="PauloCodex"><img src="img/paulocodex-horizontal-escuro.svg" alt="paulocodex" width="150" height="50"></a>
   <nav aria-label="Seções">
-   <a href="#galeria">Telas</a><a href="#planos">Grátis x PRO</a><a href="#recursos">Recursos</a><a href="#privacidade">Privacidade</a>
+   <a href="#video">Vídeo</a><a href="#galeria">Telas</a><a href="#planos">Grátis x PRO</a><a href="#recursos">Recursos</a><a href="#privacidade">Privacidade</a>
   </nav>
   <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.paulocodex.maxcam">Baixar na Google Play</a>
  </div>
@@ -124,15 +125,15 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  <div class="wrap">
   <div>
    <h1 class="alca">Câmera pro<br>na <span data-selecao>mão</span></h1>
-   <p class="lead">MAXCAM é uma câmera manual profissional para Android: você controla ISO, obturador, foco e balanço de branco, e grava em RAW, 4K e formatos de cinema. Sem conta, sem anúncios, sem rastreamento.</p>
+   <p class="lead">MAXCAM é uma câmera manual profissional para Android e iPhone: você controla ISO, obturador, foco e balanço de branco, e grava em RAW, 4K e formatos de cinema. Sem conta, sem anúncios, sem rastreamento.</p>
    <div class="cta-row">
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.paulocodex.maxcam">Baixar na Google Play</a>
-    <a class="btn ghost" href="#galeria">Ver as telas</a>
+    <a class="btn ghost" href="https://apps.apple.com/br/app/id6845320611">Baixar na App Store</a>
    </div>
    <p class="cta-note">Grátis para baixar. O MAXCAM PRO é uma compra única e opcional, sem assinatura.</p>
   </div>
   <div class="hero-phone">
-   <div class="phone" data-cursor="você"><img src="img/capturas/01-camera-video.jpg" alt="Tela da câmera de vídeo do MAXCAM com controles de lente, quadro, obturador, foco, ISO e balanço de branco" width="640" height="1351"></div>
+   <div class="phone" data-cursor="você"><img src="img/capturas/02-movimento-treino.jpg" alt="Treino de pan no MAXCAM: contagem e quatro critérios, direção, velocidade, horizonte e firmeza" width="860" height="1694"></div>
    <img class="cursor" src="img/cursor-azul.svg" alt="" width="64" height="64">
   </div>
  </div>
@@ -149,39 +150,52 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
    <div class="fact" data-reveal>
     <h3>Em uma linha</h3>
     <ul>
-     <li>Android, interface em português, inglês, espanhol e francês</li>
+     <li>Android e iPhone, interface em português, inglês, espanhol e francês</li>
      <li>Baixe grátis e teste no seu aparelho</li>
      <li>PRO: compra única, sem assinatura</li>
-     <li>O que o celular não oferece, o app não mostra: recursos como RAW, HLG e 120/240 fps dependem do Camera2 do aparelho</li>
+     <li>O que o celular não oferece, o app não mostra: recursos como RAW, HLG e 120/240 fps dependem do aparelho</li>
     </ul>
    </div>
   </div>
  </div>
 </section>
 
+<section class="bg-escuro on-dark" id="video">
+ <div class="wrap cols filme">
+  <div>
+   <h2 class="alca">Enquadre e <span data-selecao>treine</span></h2>
+   <p>São 17 grades para montar o quadro, dos terços à espiral áurea. Você troca sem sair do visor. A dos terços é grátis; as outras são do PRO.</p>
+   <p>O guia ensina 15 movimentos de câmera, como pan, tilt e dolly. Toque em Praticar e o app confere direção, velocidade, horizonte e firmeza enquanto você move o celular.</p>
+  </div>
+  <video src="img/maxcam.mp4" poster="img/maxcam-capa.jpg" width="810" height="1800" muted loop playsinline controls preload="none" aria-label="Vídeo sem som, de 17 segundos: grades, treino de movimento, nível, controle manual, LUT e estúdio de áudio no MAXCAM"></video>
+ </div>
+</section>
 <section class="bg-amarelo" id="galeria">
  <div class="wrap">
   <h2 class="alca">A interface <span data-selecao>real</span></h2>
-  <p>Capturas do app rodando em um emulador Android. Toque numa tela para ampliar.</p>
+  <p>Telas do app em um iPhone de verdade. Toque numa tela para ampliar.</p>
   <div class="gallery" role="list">
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/01-camera-video.jpg" data-alt="Câmera de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/01-camera-video.jpg" alt="Câmera de vídeo" width="640" height="1351"></div></button><figcaption>Câmera de vídeo</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/02-camera-foto.jpg" data-alt="Câmera de foto"><div class="phone"><img loading="lazy" src="img/capturas/02-camera-foto.jpg" alt="Câmera de foto" width="640" height="1351"></div></button><figcaption>Câmera de foto</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/03-escopes-zebra.jpg" data-alt="Escopes: zebra, peaking e false color"><div class="phone"><img loading="lazy" src="img/capturas/03-escopes-zebra.jpg" alt="Painel de escopos com zebra, peaking e false IRE" width="640" height="1351"></div></button><figcaption>Zebra, peaking e false IRE</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/04-lut.jpg" data-alt="Painel de LUT"><div class="phone"><img loading="lazy" src="img/capturas/04-lut.jpg" alt="Painel de LUT com looks e opção de gravar no vídeo" width="640" height="1351"></div></button><figcaption>LUTs no visor ou no vídeo</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/05-ajustes-video.jpg" data-alt="Ajustes de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/05-ajustes-video.jpg" alt="Ajustes de vídeo, cor, escopos e grades" width="640" height="1334"></div></button><figcaption>Ajustes de vídeo, cor e grades</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/06-estudio-audio.jpg" data-alt="Estúdio de Áudio"><div class="phone"><img loading="lazy" src="img/capturas/06-estudio-audio.jpg" alt="Estúdio de Áudio com medidor, ganho, entrada e efeitos" width="640" height="1351"></div></button><figcaption>Estúdio de Áudio</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/07-album.jpg" data-alt="Álbum"><div class="phone"><img loading="lazy" src="img/capturas/07-album.jpg" alt="Álbum com as fotos feitas no app" width="640" height="1351"></div></button><figcaption>Álbum</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/08-camera-pt-br.jpg" data-alt="Câmera em português"><div class="phone"><img loading="lazy" src="img/capturas/08-camera-pt-br.jpg" alt="Câmera com a interface em português" width="640" height="1351"></div></button><figcaption>Interface em português</figcaption></figure>
-   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/09-ajustes-pt-br.jpg" data-alt="Ajustes em português"><div class="phone"><img loading="lazy" src="img/capturas/09-ajustes-pt-br.jpg" alt="Ajustes em português" width="640" height="1334"></div></button><figcaption>Ajustes em português</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/01-grades.jpg" data-alt="Grades de composição"><div class="phone"><img loading="lazy" src="img/capturas/01-grades.jpg" alt="Painel de grades do MAXCAM com terços, espiral áurea, cruz central e diagonal" width="860" height="1694"></div></button><figcaption>Grades de composição</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/02-movimento-treino.jpg" data-alt="Treino de movimento"><div class="phone"><img loading="lazy" src="img/capturas/02-movimento-treino.jpg" alt="Treino de pan no MAXCAM: contagem e quatro critérios, direção, velocidade, horizonte e firmeza" width="860" height="1694"></div></button><figcaption>Treino de movimento</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/03-movimentos.jpg" data-alt="Guia de movimentos"><div class="phone"><img loading="lazy" src="img/capturas/03-movimentos.jpg" alt="Guia de movimentos do MAXCAM com pan, tilt, dolly in e dolly out" width="860" height="1694"></div></button><figcaption>Guia de movimentos</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/04-nivel.jpg" data-alt="Nível no visor"><div class="phone"><img loading="lazy" src="img/capturas/04-nivel.jpg" alt="Painel de nível do MAXCAM com a bolha ligada e os estilos linha, 360 graus, laser e tubo" width="860" height="1694"></div></button><figcaption>Nível no visor</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/05-camera.jpg" data-alt="Câmera de vídeo"><div class="phone"><img loading="lazy" src="img/capturas/05-camera.jpg" alt="Câmera de vídeo do MAXCAM com a grade dos terços e os controles de lente, quadro, obturador, foco, ISO e balanço de branco" width="860" height="1694"></div></button><figcaption>Câmera de vídeo</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/06-obturador.jpg" data-alt="Obturador em ângulo"><div class="phone"><img loading="lazy" src="img/capturas/06-obturador.jpg" alt="Régua do obturador do MAXCAM em 180 graus" width="860" height="1694"></div></button><figcaption>Obturador em ângulo</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/07-lentes.jpg" data-alt="Escolha da lente"><div class="phone"><img loading="lazy" src="img/capturas/07-lentes.jpg" alt="Painel de lentes do MAXCAM com 14, 26 e 66 milímetros" width="860" height="1694"></div></button><figcaption>Escolha da lente</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/08-quadro.jpg" data-alt="Quadro e anamórfico"><div class="phone"><img loading="lazy" src="img/capturas/08-quadro.jpg" alt="Painel de quadro do MAXCAM com proporções, anamórfico e estabilização" width="860" height="1694"></div></button><figcaption>Quadro e anamórfico</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/09-lut.jpg" data-alt="LUTs com amostra"><div class="phone"><img loading="lazy" src="img/capturas/09-lut.jpg" alt="Painel de LUT do MAXCAM com as amostras de cor" width="860" height="1694"></div></button><figcaption>LUTs com amostra</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/10-estudio-audio.jpg" data-alt="Estúdio de áudio"><div class="phone"><img loading="lazy" src="img/capturas/10-estudio-audio.jpg" alt="Estúdio de áudio do MAXCAM com medidor, onda, microfone e efeitos" width="860" height="1694"></div></button><figcaption>Estúdio de áudio</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/11-gravando-audio.jpg" data-alt="Gravando o som"><div class="phone"><img loading="lazy" src="img/capturas/11-gravando-audio.jpg" alt="Estúdio de áudio do MAXCAM gravando, com a onda em movimento" width="860" height="1694"></div></button><figcaption>Gravando o som</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/12-ajustes.jpg" data-alt="Ajustes"><div class="phone"><img loading="lazy" src="img/capturas/12-ajustes.jpg" alt="Ajustes do MAXCAM com LUT, grade, guia do sol e nível" width="860" height="1694"></div></button><figcaption>Ajustes</figcaption></figure>
   </div>
-  <p class="note">Cena do visor: exemplo (a cena virtual do emulador, não uma foto real); interface real. Algumas telas vêm de uma versão de teste com o PRO liberado para mostrar os recursos. Capturas feitas em emulador, não em aparelho físico.</p>
+  <p class="note">Telas reais, gravadas em um iPhone com a interface em inglês; o app também está em português. A cena no visor é ilustrativa, gerada por IA. Algumas telas mostram recursos do PRO.</p>
  </div>
 </section>
 
 <section class="bg-branco" id="planos">
  <div class="wrap">
   <h2 class="alca">Grátis x <span data-selecao>PRO</span></h2>
-  <p>Baixe grátis e teste. O PRO é uma compra única e opcional, sem assinatura. O preço é o que a Google Play mostra no seu país.</p>
+  <p>Baixe grátis e teste. O PRO é uma compra única e opcional, sem assinatura. O preço é o que a loja do seu celular mostra antes de você confirmar.</p>
   <div class="plans">
    <div class="plan free" data-reveal data-cursor="grátis">
     <h3>Grátis</h3>
@@ -221,6 +235,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
    <div class="card alt" data-reveal><h3>LUTs</h3><p>LUTs 3D integradas, no visor ou gravadas no vídeo. No PRO, importe a sua LUT .cube.</p></div>
    <div class="card alt" data-reveal><h3>Estúdio de Áudio</h3><p>Gravador nativo com medidor, ganho e entrada por USB-C ou Bluetooth. No PRO: WAV 48 kHz, EQ de 7 bandas, compressor, gate e reverb.</p></div>
    <div class="card" data-reveal><h3>Álbum</h3><p>As fotos, os vídeos e os áudios gravados ficam no app, com busca, filtro e seleção.</p></div>
+   <div class="card" data-reveal><h3>Grades e movimentos</h3><p>17 grades no visor (a dos terços é grátis, as outras são do PRO) e um guia com 15 movimentos de câmera, com treino.</p></div>
    <div class="card" data-reveal><h3>Enquadramento</h3><p>Proporções 3:4, 9:16, 1:1, 16:9, 2,39:1 e Full, com prévia igual ao arquivo, e nível com giroscópio.</p></div>
    <div class="card" data-reveal><h3>Para o set</h3><p>Claquete digital, saída HDMI limpa pelo USB-C e guia do sol com os horários da golden hour.</p></div>
   </div>
@@ -238,7 +253,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
     <li>Fotos, vídeos e áudios ficam no seu aparelho</li>
    </ul>
    <div>
-    <p>Duas funções opcionais usam a internet e vêm desligadas: o clima no guia do sol e o mapa da marca d'água. A compra do PRO fica na sua conta Google Play, então você restaura em outro aparelho.</p>
+    <p>As funções opcionais que usam a internet vêm desligadas: o clima no guia do sol e, no Android, o mapa da marca d'água. A compra do PRO fica na sua conta da loja, Google Play ou App Store.</p>
     <div class="chips" aria-label="Idiomas"><span class="chip">PT</span><span class="chip">EN</span><span class="chip">ES</span><span class="chip">FR</span></div>
    </div>
   </div>
@@ -249,7 +264,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  <img class="mancha" src="img/mancha.svg" alt="" style="opacity:1">
  <div class="wrap" style="position:relative;z-index:1">
   <h2 class="alca">Leve a câmera na <span data-selecao>mão</span></h2>
-  <div class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.paulocodex.maxcam">Baixar na Google Play</a></div>
+  <div class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.paulocodex.maxcam">Baixar na Google Play</a><a class="btn ghost" href="https://apps.apple.com/br/app/id6845320611">Baixar na App Store</a></div>
   <div class="alca letreiro" data-letreiro aria-label="Foto, vídeo, RAW DNG, 4K, LUT, zebra, peaking"><span>FOTO · VÍDEO · RAW DNG · 4K · LUT · ZEBRA · PEAKING · </span><span aria-hidden="true">FOTO · VÍDEO · RAW DNG · 4K · LUT · ZEBRA · PEAKING · </span></div>
   <div class="links">
    <a href="https://legal.paulocodex.com/maxcam/privacidade.html">Política de privacidade</a>
@@ -263,7 +278,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 <footer>
  <div class="wrap">
   <img src="img/paulocodex-horizontal-branco.svg" alt="paulocodex" width="150" height="50">
-  <p>Vitrine aberta do MAXCAM: só capturas e informações, sem código-fonte. Cena do visor: exemplo; interface real. Capturas de emulador Android, não de aparelho físico. Google Play é marca da Google LLC.</p>
+  <p>Vitrine aberta do MAXCAM: só telas e informações, sem código-fonte. Telas gravadas em um iPhone; a cena no visor é ilustrativa, gerada por IA. Google Play é marca da Google LLC. App Store e iPhone são marcas da Apple Inc.</p>
  </div>
 </footer>
 
@@ -279,6 +294,10 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  document.getElementById('fechar').addEventListener('click',function(){d.close()});
  d.addEventListener('click',function(e){if(e.target===d||e.target===i){d.close()}});
 })();
+</script>
+<script>
+// o vídeo só toca quando aparece, e nunca sozinho para quem pediu menos movimento
+{const v=document.querySelector('.filme video');let parou=0,eu=0;if(!matchMedia('(prefers-reduced-motion:reduce)').matches)new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!parou)v.play().catch(()=>{})}else if(!v.paused){eu=1;v.pause()}},{threshold:.35}).observe(v);v.addEventListener('pause',()=>{if(!eu)parou=1;eu=0});v.addEventListener('play',()=>{parou=0})}
 </script>
 </body>
 </html>
